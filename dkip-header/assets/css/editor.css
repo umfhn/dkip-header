@@ -1,0 +1,7 @@
+.dkip-hdr__editor-wrap .dkip-hdr__inner{ outline:1px dashed rgba(125,125,125,.35); }
+.dkip-hdr__editor-wrap .dkip-logo__img{ pointer-events:none; }
+.dkip-hdr__editor-wrap .dkip-btn{ cursor:default; }
+.dkip-menuitem{ background:rgba(125,125,125,.05); padding:8px; border-radius:8px; margin:8px 0; }
+.dkip-colorfield .components-color-palette{ margin:6px 0 10px; }
+.dkip-hdr__editor-wrap .dkip-action-slot{ margin-bottom:16px; padding:12px; background:rgba(125,125,125,.06); border-radius:8px; }
+.dkip-hdr__editor-wrap .dkip-action-slot__title{ margin:0 0 8px; font-size:13px; font-weight:600; text-transform:uppercase; letter-spacing:.02em; }
